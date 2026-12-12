@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <strong class="brand-logo">📖 BookHub</strong>
+    <div>
+      <a href="#">Home</a>
+      <a href="#books">Books</a>
+      <a href="#categories">Categories</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="btn">🛒 Cart (0)</button>
+  </div>
+  <div class="hero">
+    <div>
+      <h1>Discover Your Next Great Read</h1>
+      <p>A wide collection of books in fiction, technology, business, education and more — all in one place.</p>
+      <button class="btn">Explore Books →</button>
+    </div>
+    <svg class="hero-img" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="240" fill="#e8dcc8"/>
+      <rect y="190" width="400" height="50" fill="#c69c6d"/>
+      <rect x="65" y="135" width="45" height="55" rx="6" fill="#0b5a5a"/>
+      <circle cx="87" cy="115" r="22" fill="#2e7d32"/>
+      <circle cx="70" cy="125" r="16" fill="#388e3c"/>
+      <circle cx="105" cy="122" r="18" fill="#43a047"/>
+      <rect x="140" y="155" width="210" height="35" rx="4" fill="#d97706"/>
+      <rect x="148" y="161" width="195" height="23" rx="2" fill="#fef3c7"/>
+      <rect x="155" y="120" width="190" height="35" rx="4" fill="#0b5a5a"/>
+      <rect x="163" y="126" width="175" height="23" rx="2" fill="#e0f2f1"/>
+    </svg>
+  </div>
+  <div id="categories" class="section">
+    <h2>Browse Categories</h2>
+    <div class="grid">
+      <div class="cat-box cat-fiction">📖 Fiction</div>
+      <div class="cat-box cat-tech">💻 Technology</div>
+      <div class="cat-box cat-business">📈 Business</div>
+      <div class="cat-box cat-edu">🎓 Education</div>
+    </div>
+  </div>
+  <div id="books" class="section">
+    <h2>Featured Books</h2>
+    <div class="grid">
+      <div class="book-card">
+        <div class="book-cover">
+          <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="150" fill="#1b3428"/>
+            <polygon points="20,130 35,70 50,130" fill="#2d5a42"/>
+            <polygon points="50,130 70,60 90,130" fill="#234734"/>
+            <circle cx="72" cy="40" r="10" fill="#fde68a" opacity="0.8"/>
+            <text x="50" y="32" fill="#fef08a" font-size="11" font-weight="bold" text-anchor="middle">The Quiet</text>
+            <text x="50" y="46" fill="#fef08a" font-size="11" font-weight="bold" text-anchor="middle">Forest</text>
+            <text x="50" y="142" fill="#ffffff" font-size="7" text-anchor="middle">A Novel</text>
+          </svg>
+        </div>
+        <div class="book-details">
+          <h4>The Quiet Forest</h4>
+          <p>by Emily Carter</p>
+          <p class="price">PKR 1,490</p>
+          <button class="btn">🛒 Add to Cart</button>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="book-cover">
+          <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="150" fill="#0f2942"/>
+            <text x="50" y="32" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Learn to</text>
+            <text x="50" y="46" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Code</text>
+            <rect x="20" y="62" width="60" height="36" rx="4" fill="#1e4976" stroke="#60a5fa" stroke-width="1.5"/>
+            <text x="50" y="85" fill="#93c5fd" font-size="14" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
+            <text x="50" y="122" fill="#cbd5e1" font-size="6.5" text-anchor="middle">A Practical Guide</text>
+            <text x="50" y="131" fill="#cbd5e1" font-size="6.5" text-anchor="middle">for Beginners</text>
+          </svg>
+        </div>
+        <div class="book-details">
+          <h4>Learn to Code</h4>
+          <p>by James Miller</p>
+          <p class="price">PKR 1,990</p>
+          <button class="btn">🛒 Add to Cart</button>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="book-cover">
+          <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="150" fill="#f8f5ee"/>
+            <text x="50" y="28" fill="#1e293b" font-size="11" font-weight="bold" text-anchor="middle">Business</text>
+            <text x="50" y="41" fill="#1e293b" font-size="11" font-weight="bold" text-anchor="middle">Basics</text>
+            <rect x="22" y="95" width="12" height="20" fill="#f59e0b"/>
+            <rect x="42" y="80" width="12" height="35" fill="#f59e0b"/>
+            <rect x="62" y="62" width="12" height="53" fill="#d97706"/>
+            <text x="50" y="132" fill="#475569" font-size="6.5" text-anchor="middle">Principles for</text>
+            <text x="50" y="140" fill="#475569" font-size="6.5" text-anchor="middle">Real-World Success</text>
+          </svg>
+        </div>
+        <div class="book-details">
+          <h4>Business Basics</h4>
+          <p>by Laura Smith</p>
+          <p class="price">PKR 2,190</p>
+          <button class="btn">🛒 Add to Cart</button>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="book-cover">
+          <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="150" fill="#faf8f5"/>
+            <text x="50" y="26" fill="#292524" font-size="10" font-weight="bold" text-anchor="middle">The</text>
+            <text x="50" y="38" fill="#292524" font-size="10" font-weight="bold" text-anchor="middle">Art of</text>
+            <text x="50" y="50" fill="#292524" font-size="10" font-weight="bold" text-anchor="middle">Learning</text>
+            <line x1="50" y1="115" x2="50" y2="85" stroke="#4d7c0f" stroke-width="2.5"/>
+            <ellipse cx="42" cy="88" rx="8" ry="4" transform="rotate(-25 42 88)" fill="#65a30d"/>
+            <ellipse cx="58" cy="84" rx="8" ry="4" transform="rotate(25 58 84)" fill="#65a30d"/>
+            <rect x="25" y="115" width="50" height="9" rx="2" fill="#d6d3d1"/>
+            <rect x="22" y="125" width="56" height="9" rx="2" fill="#a8a29e"/>
+          </svg>
+        </div>
+        <div class="book-details">
+          <h4>The Art of Learning</h4>
+          <p>by Daniel Brooks</p>
+          <p class="price">PKR 1,690</p>
+          <button class="btn">🛒 Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="contact" class="footer">
+    <div class="footer-grid">
+      <div>
+        <strong>📖 BookHub</strong>
+        <p>Your one-stop online bookstore for fiction, technology, business and education.</p>
+      </div>
+      <div>
+        <strong>Useful Links</strong>
+        <a href="#">Home</a>
+        <a href="#books">Books</a>
+        <a href="#categories">Categories</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <strong>Contact Us</strong>
+        <p>✉️ support@bookhub.com</p>
+        <p>📞 +92 51 1234567</p>
+        <p>📍 Islamabad, Pakistan</p>
+      </div>
+      <div>
+        <strong>Follow Us</strong>
+        <p>Facebook | Instagram | YouTube | LinkedIn</p>
+      </div>
+    </div>
+    <div class="copy">© 2026 BookHub. All Rights Reserved.</div>
+  </div>
+
+</body>
+</html>
